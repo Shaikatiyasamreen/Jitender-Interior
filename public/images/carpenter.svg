@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="woodBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5ece1" />
+      <stop offset="100%" stop-color="#e3ceb5" />
+    </linearGradient>
+    <linearGradient id="plank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b57c4c" />
+      <stop offset="100%" stop-color="#8c5830" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#woodBg)" />
+  
+  <rect x="90" y="70" width="420" height="260" rx="8" fill="#d9c2a6" opacity="0.4" />
+  <rect x="130" y="210" width="340" height="48" rx="4" fill="url(#plank)" />
+  <line x1="130" y1="226" x2="470" y2="226" stroke="#754723" stroke-width="2" opacity="0.4" />
+  <line x1="130" y1="242" x2="470" y2="242" stroke="#754723" stroke-width="2" opacity="0.4" />
+  
+  <path d="M180 140 L370 140 L380 175 L360 165 L350 175 L335 165 L325 175 L310 165 L300 175 L285 165 L275 175 L260 165 L250 175 L235 165 L225 175 L210 165 L200 175 L180 175 Z" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+  <path d="M370 130 L425 130 Q440 130 440 155 Q440 185 415 185 L370 185 Z" fill="#6b3e1f" />
+  <rect x="392" y="145" width="26" height="26" rx="5" fill="#e3ceb5" />
+  
+  <path d="M160 280 Q175 265 190 280 T220 280" fill="none" stroke="#a66d3f" stroke-width="4" stroke-linecap="round" />
+  <path d="M370 285 Q385 270 400 285 T430 285" fill="none" stroke="#a66d3f" stroke-width="4" stroke-linecap="round" />
+  <text x="300" y="345" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#5c381c" text-anchor="middle" letter-spacing="2">CARPENTER WORKS</text>
+</svg>

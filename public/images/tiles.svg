@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f6f2" />
+      <stop offset="100%" stop-color="#e8e2d5" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#tileBg)" />
+  
+  <g transform="translate(135, 55)">
+    
+    <rect x="0" y="0" width="105" height="105" rx="4" fill="#ffffff" stroke="#d1c7b7" stroke-width="2" />
+    <path d="M0 0 L105 105 M105 0 L0 105" stroke="#c2a478" stroke-width="1.5" opacity="0.35" />
+    <rect x="112" y="0" width="105" height="105" rx="4" fill="#3a4a58" stroke="#2c3945" stroke-width="2" />
+    <circle cx="164.5" cy="52.5" r="26" fill="none" stroke="#e8e2d5" stroke-width="2" opacity="0.5" />
+    <rect x="224" y="0" width="105" height="105" rx="4" fill="#c2a478" stroke="#a68a61" stroke-width="2" />
+    <polygon points="276.5,18 310,52.5 276.5,87 243,52.5" fill="#f8f6f2" opacity="0.35" />
+    
+    <rect x="0" y="112" width="105" height="105" rx="4" fill="#c2a478" stroke="#a68a61" stroke-width="2" />
+    <circle cx="52.5" cy="164.5" r="24" fill="#f8f6f2" opacity="0.35" />
+    <rect x="112" y="112" width="105" height="105" rx="4" fill="#ffffff" stroke="#d1c7b7" stroke-width="2" />
+    <polygon points="164.5,130 198,164.5 164.5,199 131,164.5" fill="#3a4a58" opacity="0.18" />
+    <rect x="224" y="112" width="105" height="105" rx="4" fill="#3a4a58" stroke="#2c3945" stroke-width="2" />
+    <path d="M224 112 L329 217 M329 112 L224 217" stroke="#e8e2d5" stroke-width="1.5" opacity="0.3" />
+  </g>
+  <text x="300" y="345" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#3a4a58" text-anchor="middle" letter-spacing="2">TILES &amp; FLOORING</text>
+</svg>

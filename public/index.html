@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jitender Interior | Carpentry & Home Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main header and navigation -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="#home">Jitender Interior</a>
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Welcome banner -->
+        <section class="hero" id="home">
+            <div class="container hero-layout">
+                <div class="hero-content">
+                    <p class="eyebrow">Carpentry and home improvement</p>
+                    <h1>Make your home feel just right.</h1>
+                    <p>Quality interior and carpentry work, completed with care and attention to detail.</p>
+                    <a class="button" href="#contact">Book a Service</a>
+                </div>
+                <img class="hero-image" src="images/interior.svg" alt="Warm living room with a sofa, table, and indoor plants">
+            </div>
+        </section>
+
+        <!-- Services offered -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">What we do</p>
+                    <h2>Our Services</h2>
+                    <p>From small repairs to home improvements, we can help with the work your space needs.</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <img src="images/carpenter.svg" alt="Wooden cabinet and carpentry tools">
+                        <h3>Carpenter Works</h3>
+                        <p>Furniture, doors, wardrobes, and repairs made to suit your home.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/painting.svg" alt="Paint roller applying a fresh coat of paint">
+                        <h3>Painting</h3>
+                        <p>Interior and exterior painting, including decorative wall textures.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/tiles.svg" alt="Neatly arranged floor tiles">
+                        <h3>Tiles</h3>
+                        <p>Flooring and tile work for bathrooms, kitchens, and other spaces.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/electrical.svg" alt="Light bulb and electrical wiring">
+                        <h3>Electrical</h3>
+                        <p>Wiring, lighting, fittings, and electrical repairs around the home.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About the business -->
+        <section class="section about-section" id="about">
+            <div class="container about-content">
+                <div>
+                    <p class="eyebrow">A little about us</p>
+                    <h2>Good work you can rely on</h2>
+                </div>
+                <p>Jitender Interior brings experience and dependable workmanship to carpentry and home improvement projects. We take care with every job, communicate clearly, and work to leave your space looking its best.</p>
+            </div>
+        </section>
+
+        <!-- Service inquiry form -->
+        <section class="section contact-section" id="contact">
+            <div class="container contact-layout">
+                <div class="contact-copy">
+                    <p class="eyebrow">Get in touch</p>
+                    <h2>Tell us what you need</h2>
+                    <p>Share a few details about your project and we can get back to you.</p>
+                </div>
+
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option value="carpenter">Carpenter Works</option>
+                        <option value="painting">Painting</option>
+                        <option value="tiles">Tiles</option>
+                        <option value="electrical">Electrical</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us a little about the work"></textarea>
+
+                    <button class="button" type="submit">Submit Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Copyright footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Jitender Interior. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
