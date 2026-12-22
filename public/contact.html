@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Jitender Interior to discuss carpentry, painting, tile, or electrical work.">
-    <title>Contact Us | Jitender Interior</title>
+    <meta name="description" content="Contact Jitendra Interior to discuss carpentry, painting, tile, or electrical work.">
+    <title>Contact Us | Jitendra Interior</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="container header-content">
-            <a class="brand" href="index.html" aria-label="Jitender Interior home">
+            <a class="brand" href="index.html" aria-label="Jitendra Interior home">
                 <span class="brand-mark">JI</span>
-                <span>JITENDER <strong>INTERIOR</strong></span>
+                <span>JITENDRA <strong>INTERIOR</strong></span>
             </a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle navigation</span></button>
             <nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -43,7 +43,7 @@
         <section class="section">
             <div class="container contact-layout">
                 <div class="contact-aside">
-                    <img class="poster-image contact-poster" src="images/jitender-poster.jpg" alt="Jitender Interior poster with our taglines and contact number">
+                    <img class="poster-image contact-poster" src="images/jitender-poster.jpg" alt="Jitendra Interior poster with our taglines and contact number">
                     <div class="contact-note">
                         <p class="eyebrow">A few details help us prepare</p>
                         <h2>What would you like to get done?</h2>
@@ -54,16 +54,29 @@
                         </div>
                     </div>
                 </div>
-                <form class="inquiry-form form-card" id="inquiry-form">
+                <form class="inquiry-form form-card" id="inquiry-form" novalidate>
                     <div class="form-heading"><p class="eyebrow">Send an inquiry</p><h2>Project inquiry</h2><p>Fields marked with * are required.</p></div>
                     <div class="form-row">
-                        <div class="form-field"><label for="name">Name *</label><input id="name" name="name" type="text" maxlength="100" autocomplete="name" required></div>
-                        <div class="form-field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="+91 98765 43210" required></div>
+                        <div class="form-field">
+                            <label for="name">Name *</label>
+                            <input id="name" name="name" type="text" maxlength="60" autocomplete="name" aria-describedby="name-error" required>
+                            <p class="field-error" id="name-error" aria-live="polite"></p>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone number *</label>
+                            <input id="phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="+91 98765 43210" aria-describedby="phone-error" required>
+                            <p class="field-error" id="phone-error" aria-live="polite"></p>
+                        </div>
                     </div>
                     <div class="form-row">
-                        <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email"></div>
-                        <div class="form-field"><label for="service">Service needed *</label>
-                            <select id="service" name="service" required>
+                        <div class="form-field">
+                            <label for="email">Email address</label>
+                            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="email-error">
+                            <p class="field-error" id="email-error" aria-live="polite"></p>
+                        </div>
+                        <div class="form-field">
+                            <label for="service">Service needed *</label>
+                            <select id="service" name="service" aria-describedby="service-error" required>
                                 <option value="">Choose a service</option>
                                 <option value="canteen-setup">Canteen Setup &amp; Interiors</option>
                                 <option value="modular-kitchen">Modular Kitchen</option>
@@ -73,10 +86,20 @@
                                 <option value="tiles">Tiles &amp; Flooring</option>
                                 <option value="electrical">Electrical Works</option>
                             </select>
+                            <p class="field-error" id="service-error" aria-live="polite"></p>
                         </div>
                     </div>
-                    <div class="form-field"><label for="location">Your area or location</label><input id="location" name="location" type="text" maxlength="120" autocomplete="address-level2" placeholder="For example, your neighbourhood"></div>
-                    <div class="form-field"><label for="message">Message *</label><textarea id="message" name="message" rows="5" maxlength="2000" required placeholder="Tell us what work you have in mind"></textarea></div>
+                    <div class="form-field">
+                        <label for="location">Your area or location *</label>
+                        <input id="location" name="location" type="text" maxlength="120" autocomplete="address-level2" placeholder="For example, your neighbourhood" aria-describedby="location-error" required>
+                        <p class="field-error" id="location-error" aria-live="polite"></p>
+                    </div>
+                    <div class="form-field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" maxlength="500" aria-describedby="message-error message-count" placeholder="Tell us what work you have in mind (optional)"></textarea>
+                        <p class="field-error" id="message-error" aria-live="polite"></p>
+                        <div class="message-meta"><span>Optional</span><span class="character-count" id="message-count" aria-live="polite">0 / 500</span></div>
+                    </div>
                     <button class="button" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
                     <p class="form-status" id="inquiry-status" role="status" aria-live="polite"></p>
                     <a class="button button-outline whatsapp-retry" id="whatsapp-retry" href="#" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp Again <span aria-hidden="true">→</span></a>
@@ -87,12 +110,12 @@
 
     <footer class="site-footer">
         <div class="container footer-main">
-            <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">JI</span><span>Jitender <strong>Interior</strong></span></a><p>Careful carpentry and home improvement for the spaces you live in every day.</p><p class="footer-tagline">Design • Create • Transform<br>Your Dream Interior – Our Expertise</p><a class="footer-contact-link" href="tel:+919620474787">+91 9620474787</a><a class="footer-contact-link" href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
+            <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">JI</span><span>Jitendra <strong>Interior</strong></span></a><p>Careful carpentry and home improvement for the spaces you live in every day.</p><p class="footer-tagline">Design • Create • Transform<br>Your Dream Interior – Our Expertise</p><a class="footer-contact-link" href="tel:+919620474787">+91 9620474787</a><a class="footer-contact-link" href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
             <div class="footer-links"><h2>Explore</h2><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
             <div class="footer-contact"><h2>Start a conversation</h2><p>Tell us what you need and we will be glad to discuss it.</p></div>
         </div>
-        <div class="container footer-bottom"><p>&copy; 2026 Jitender Interior. All rights reserved.</p><a href="admin.html">Admin</a></div>
+        <div class="container footer-bottom"><p>&copy; 2026 Jitendra Interior. All rights reserved.</p><a href="admin.html">Admin</a></div>
     </footer>
-    <a class="floating-whatsapp" href="https://wa.me/919620474787?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20interior%20work." target="_blank" rel="noopener noreferrer" aria-label="Chat with Jitender Interior on WhatsApp"><span class="whatsapp-icon" aria-hidden="true">W</span><span>WhatsApp</span></a>
+    <a class="floating-whatsapp" href="https://wa.me/919620474787?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20interior%20work." target="_blank" rel="noopener noreferrer" aria-label="Chat with Jitendra Interior on WhatsApp"><span class="whatsapp-icon" aria-hidden="true">W</span><span>WhatsApp</span></a>
 </body>
 </html>

@@ -1,8 +1,8 @@
 {
-  "name": "jitender-interior",
+  "name": "jitendra-interior",
   "version": "1.0.0",
   "private": true,
-  "description": "Jitender Interior home services website",
+  "description": "Jitendra Interior home services website",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

@@ -14,8 +14,7 @@ const allowedServices = new Set([
     "carpentry",
     "painting",
     "tiles",
-    "electrical",
-    "other"
+    "electrical"
 ]);
 const allowedStatuses = new Set(["Pending", "Contacted", "Completed"]);
 let pool;
@@ -87,6 +86,20 @@ function requireAdmin(req, res, next) {
     next();
 }
 
+function normalizeIndianPhone(value) {
+    let digits = value.trim().replace(/[\s-]/g, "");
+    if (digits.startsWith("+91")) {
+        digits = digits.slice(3);
+    }
+    digits = digits.replace(/^0/, "");
+
+    if (!/^[6-9]\d{9}$/.test(digits) || /^(\d)\1{9}$/.test(digits)) {
+        return "";
+    }
+
+    return `+91${digits}`;
+}
+
 function validateInquiry(body) {
     if (!body || typeof body !== "object" || Array.isArray(body)) {
         return { error: "A valid inquiry object is required." };
@@ -99,30 +112,31 @@ function validateInquiry(body) {
 
     const inquiry = {
         name: (body.name || "").trim(),
-        phone: (body.phone || "").trim(),
+        phone: normalizeIndianPhone(body.phone || ""),
         email: (body.email || "").trim(),
         service: (body.service || "").trim(),
         location: (body.location || "").trim(),
         message: (body.message || "").trim()
     };
+    const rawMessageLength = (body.message || "").length;
 
-    if (!inquiry.name || inquiry.name.length > 100) {
-        return { error: "Name is required and must be 100 characters or fewer." };
+    if (inquiry.name.length < 2 || inquiry.name.length > 60 || !/^[A-Za-z\s]+$/.test(inquiry.name)) {
+        return { error: "Name must contain 2 to 60 letters and spaces only." };
     }
-    if (!/^[+]?[\d\s().-]{7,20}$/.test(inquiry.phone) || inquiry.phone.replace(/\D/g, "").length < 7) {
-        return { error: "Enter a valid phone number." };
+    if (!inquiry.phone) {
+        return { error: "Enter a valid Indian phone number." };
     }
-    if (inquiry.email && (inquiry.email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inquiry.email))) {
+    if (inquiry.email && (inquiry.email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(inquiry.email))) {
         return { error: "Enter a valid email address." };
     }
     if (!allowedServices.has(inquiry.service)) {
         return { error: "Choose one of the listed services." };
     }
-    if (inquiry.location.length > 120) {
-        return { error: "Location must be 120 characters or fewer." };
+    if (inquiry.location.length < 3 || inquiry.location.length > 120) {
+        return { error: "Location must be between 3 and 120 characters." };
     }
-    if (!inquiry.message || inquiry.message.length > 2000) {
-        return { error: "Message is required and must be 2000 characters or fewer." };
+    if (rawMessageLength > 500) {
+        return { error: "Message must be 500 characters or fewer." };
     }
 
     return { inquiry };
@@ -223,7 +237,7 @@ if (require.main === module) {
         const port = requireConfiguration();
         getDatabasePool();
         app.listen(port, () => {
-            console.log(`Jitender Interior is running at http://localhost:${port}`);
+            console.log(`Jitendra Interior is running at http://localhost:${port}`);
         });
     } catch (error) {
         console.error(`Server could not start: ${error.message}`);

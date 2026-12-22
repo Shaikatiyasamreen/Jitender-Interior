@@ -1130,6 +1130,35 @@ h1 {
     color: var(--secondary);
 }
 
+.form-field input[aria-invalid="true"],
+.form-field select[aria-invalid="true"],
+.form-field textarea[aria-invalid="true"] {
+    border-color: #b54752;
+    background: #fffafa;
+    box-shadow: 0 0 0 2px rgba(181, 71, 82, 0.08);
+}
+
+.field-error {
+    display: none;
+    margin: 0;
+    color: #b42332;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.field-error:not(:empty) {
+    display: block;
+}
+
+.message-meta {
+    display: flex;
+    justify-content: space-between;
+    color: var(--secondary);
+    font-size: 0.78rem;
+    line-height: 1.4;
+}
+
 .form-status {
     min-height: 24px;
     margin: 12px 0 0;
@@ -1365,7 +1394,8 @@ h1 {
     display: flex;
     position: fixed;
     z-index: 20;
-    right: 22px;
+    left: 20px;
+    right: auto;
     bottom: 22px;
     align-items: center;
     gap: 9px;
@@ -1688,7 +1718,8 @@ h1 {
     }
 
     .floating-whatsapp {
-        right: 14px;
+        left: 14px;
+        right: auto;
         bottom: 14px;
         min-height: 48px;
         padding-right: 14px;
