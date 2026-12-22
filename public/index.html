@@ -3,121 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jitender Interior | Carpentry & Home Services</title>
+    <meta name="description" content="Jitender Interior provides carpentry, painting, tile, and electrical services for your home.">
+    <title>Jitender Interior | Home Services</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Main header and navigation -->
+    <!-- Shared site header -->
     <header class="site-header">
         <div class="container header-content">
-            <a class="brand" href="#home">JITENDER INTERIOR</a>
-            <nav aria-label="Main navigation">
-                <a href="#home">Home</a>
-                <a href="#services">Services</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
+            <a class="brand" href="index.html" aria-label="Jitender Interior home">
+                <span class="brand-mark">JI</span>
+                <span>JITENDER <strong>INTERIOR</strong></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+                <span class="sr-only">Toggle navigation</span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a class="active" href="index.html" aria-current="page">Home</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
             </nav>
+        </div>
+        <div class="header-meta">
+            <div class="container header-meta-inner">
+                <p>Design • Create • Transform <span>Your Dream Interior – Our Expertise</span></p>
+                <div class="contact-links">
+                    <a href="tel:+919620474787">+91 9620474787</a>
+                    <a href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+                </div>
+            </div>
         </div>
     </header>
 
     <main>
-        <!-- Welcome banner -->
-        <section class="hero" id="home">
+        <!-- Hero section -->
+        <section class="hero">
             <div class="container hero-layout">
-                <div class="hero-content">
-                    <p class="eyebrow">Carpentry and home improvement</p>
-                    <h1>Make your home feel just right.</h1>
-                    <p>Quality interior and carpentry work, completed with care and attention to detail.</p>
-                    <a class="button" href="#contact">Book a Service</a>
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> Thoughtful work for everyday homes</p>
+                    <h1>Good work makes a house <span>feel like home.</span></h1>
+                    <p class="hero-description">From custom carpentry to finishing touches, we help make your home comfortable, useful, and beautifully cared for.</p>
+                    <div class="hero-actions">
+                        <a class="text-link" href="services.html">Explore our services</a>
+                    </div>
+                    <div class="hero-proof">
+                        <span class="proof-icon" aria-hidden="true">✓</span>
+                        <p>Carpentry, painting, tiles, and electrical work — all in one place.</p>
+                    </div>
                 </div>
-                <img class="hero-image" src="images/interior.svg" alt="Warm living room with a sofa, table, and indoor plants">
+                <div class="hero-visual">
+                    <img src="images/living-room.jpg" alt="Sunlit living room with comfortable seating and natural materials">
+                    <a class="image-note" href="contact.html" aria-label="Book a free consultation">
+                        <span class="note-icon" aria-hidden="true">⌂</span>
+                        <span><strong>Book a free consultation</strong><small>Let's discuss your project</small></span>
+                    </a>
+                    <span class="visual-shape visual-shape-one" aria-hidden="true"></span>
+                    <span class="visual-shape visual-shape-two" aria-hidden="true"></span>
+                </div>
             </div>
         </section>
 
-        <!-- Services offered -->
+        <!-- Featured business poster -->
+        <section class="section poster-section">
+            <div class="container poster-feature">
+                <img class="poster-image" src="images/jitender-poster.jpg" alt="Jitender Interior poster: Design, Create, Transform; Your Dream Interior, Our Expertise">
+                <div class="poster-copy">
+                    <p class="eyebrow">Meet your home improvement partner</p>
+                    <h2>Meet Jitender Interior Carpenter</h2>
+                    <p>From thoughtful carpentry to complete home interiors, bring your ideas to life with reliable workmanship and careful finishing.</p>
+                    <p class="poster-tagline">Design • Create • Transform</p>
+                    <p class="poster-tagline">Your Dream Interior – Our Expertise</p>
+                    <div class="hero-actions">
+                        <a class="button" href="contact.html">Book a consultation <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="tel:+919620474787">Call +91 9620474787</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service overview -->
         <section class="section" id="services">
             <div class="container">
                 <div class="section-heading">
-                    <p class="eyebrow">What we do</p>
-                    <h2>Our Services</h2>
-                    <p>From small repairs to home improvements, we can help with the work your space needs.</p>
+                    <div>
+                        <p class="eyebrow">What we can help with</p>
+                        <h2>Home services, handled with care</h2>
+                    </div>
+                    <a class="text-link" href="services.html">View all services <span aria-hidden="true">→</span></a>
                 </div>
-
                 <div class="service-grid">
                     <article class="service-card">
-                        <img src="images/carpenter.svg" alt="Wooden cabinet and carpentry tools">
-                        <h3>Carpenter Works</h3>
-                        <p>Furniture, doors, wardrobes, and repairs made to suit your home.</p>
+                        <img src="images/kitchen-interior.jpg" alt="Warm kitchen and dining room with timber finishes">
+                        <div class="card-content">
+                            <span class="service-badge">Hospitality</span>
+                            <h3>Canteen Setup &amp; Interiors</h3>
+                            <p>Plan inviting, practical canteen spaces with considered seating and finishes.</p>
+                            <a class="card-link" href="services.html#canteen-setup">Explore canteen interiors <span aria-hidden="true">→</span></a>
+                        </div>
                     </article>
                     <article class="service-card">
-                        <img src="images/painting.svg" alt="Paint roller applying a fresh coat of paint">
-                        <h3>Painting</h3>
-                        <p>Interior and exterior painting, including decorative wall textures.</p>
+                        <img src="images/kitchen-interior.jpg" alt="Modern kitchen with warm timber cabinetry">
+                        <div class="card-content">
+                            <span class="service-badge">Kitchen</span>
+                            <h3>Modular Kitchen</h3>
+                            <p>Make everyday cooking easier with a kitchen planned around your home.</p>
+                            <a class="card-link" href="services.html#modular-kitchen">Explore modular kitchens <span aria-hidden="true">→</span></a>
+                        </div>
                     </article>
                     <article class="service-card">
-                        <img src="images/tiles.svg" alt="Neatly arranged floor tiles">
-                        <h3>Tiles</h3>
-                        <p>Flooring and tile work for bathrooms, kitchens, and other spaces.</p>
+                        <img src="images/lighting-detail.jpg" alt="Modern interior with layered lighting">
+                        <div class="card-content">
+                            <span class="service-badge">Smart home</span>
+                            <h3>Voice Control Smart Interiors</h3>
+                            <p>Explore voice-controlled lighting and smart home fittings.</p>
+                            <a class="card-link" href="services.html#smart-interiors">Explore smart interiors <span aria-hidden="true">→</span></a>
+                        </div>
                     </article>
                     <article class="service-card">
-                        <img src="images/electrical.svg" alt="Light bulb and electrical wiring">
-                        <h3>Electrical</h3>
-                        <p>Wiring, lighting, fittings, and electrical repairs around the home.</p>
+                        <img src="images/timber-interior.jpg" alt="Bright home interior with a timber staircase and custom furniture">
+                        <div class="card-content">
+                            <span class="service-badge">Carpentry</span>
+                            <h3>Carpenter Works</h3>
+                            <p>Furniture, doors, wardrobes, fittings, and repairs built around your space.</p>
+                            <a class="card-link" href="services.html#carpentry">Explore carpentry <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/painting-finish.jpg" alt="Light-filled living room with fresh, neutral wall finishes">
+                        <div class="card-content">
+                            <span class="service-badge">Painting</span>
+                            <h3>Painting</h3>
+                            <p>Fresh interior and exterior finishes, including simple wall textures.</p>
+                            <a class="card-link" href="services.html#painting">Explore painting <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/kitchen-interior.jpg" alt="Warm kitchen and dining room with timber cabinetry and flooring">
+                        <div class="card-content">
+                            <span class="service-badge">Flooring</span>
+                            <h3>Tiles &amp; Flooring</h3>
+                            <p>Careful floor, bathroom, and kitchen tile installation and repairs.</p>
+                            <a class="card-link" href="services.html#tiles">Explore tile work <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/lighting-detail.jpg" alt="Modern interior with recessed ceiling lights and pendant lighting">
+                        <div class="card-content">
+                            <span class="service-badge">Electrical</span>
+                            <h3>Electrical Works</h3>
+                            <p>Lighting, fittings, wiring, and everyday electrical repairs.</p>
+                            <a class="card-link" href="services.html#electrical">Explore electrical <span aria-hidden="true">→</span></a>
+                        </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- About the business -->
-        <section class="section about-section" id="about">
-            <div class="container about-content">
+        <!-- Simple process section -->
+        <section class="section section-tint">
+            <div class="container process-layout">
+                <div class="process-intro">
+                    <p class="eyebrow">A straightforward process</p>
+                    <h2>From the first chat to the final touch</h2>
+                    <p>We keep the process clear, so you know what to expect at every step.</p>
+                    <a class="button button-outline" href="contact.html">Tell us about your project <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="process-list">
+                    <article class="process-step">
+                        <span>01</span>
+                        <div><h3>Share your plans</h3><p>Tell us what you would like done and where.</p></div>
+                    </article>
+                    <article class="process-step">
+                        <span>02</span>
+                        <div><h3>Discuss the details</h3><p>We will talk through the work and arrange the next steps.</p></div>
+                    </article>
+                    <article class="process-step">
+                        <span>03</span>
+                        <div><h3>Get the work done</h3><p>Our team completes the agreed work with care.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured project ideas -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A look at the possibilities</p>
+                        <h2>Ideas for a more comfortable home</h2>
+                    </div>
+                    <a class="text-link" href="projects.html">See project highlights <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="feature-grid">
+                    <a class="feature-card feature-card-large" href="projects.html">
+                        <img src="images/kitchen-interior.jpg" alt="Warm modern interior with a dining area and timber finishes">
+                        <span class="feature-label">Living spaces</span>
+                        <span class="feature-title">Small details. A warmer welcome.</span>
+                    </a>
+                    <a class="feature-card" href="projects.html">
+                        <img src="images/timber-interior.jpg" alt="Custom timber details and comfortable furniture in a home">
+                        <span class="feature-label">Carpentry</span>
+                        <span class="feature-title">Storage that fits your day.</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing call to action -->
+        <section class="closing-cta">
+            <div class="container closing-content">
                 <div>
-                    <p class="eyebrow">A little about us</p>
-                    <h2>Good work you can rely on</h2>
+                    <p class="eyebrow">Have a project in mind?</p>
+                    <h2>Let's make your home work better for you.</h2>
                 </div>
-                <p>Jitender Interior brings experience and dependable workmanship to carpentry and home improvement projects. We take care with every job, communicate clearly, and work to leave your space looking its best.</p>
-            </div>
-        </section>
-
-        <!-- Service inquiry form -->
-        <section class="section contact-section" id="contact">
-            <div class="container contact-layout">
-                <div class="contact-copy">
-                    <p class="eyebrow">Get in touch</p>
-                    <h2>Tell us what you need</h2>
-                    <p>Share a few details about your project and we can get back to you.</p>
-                </div>
-
-                <form class="contact-form" action="#" method="post">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
-
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
-
-                    <label for="service">Service Needed</label>
-                    <select id="service" name="service" required>
-                        <option value="">Choose a service</option>
-                        <option value="carpenter">Carpenter Works</option>
-                        <option value="painting">Painting</option>
-                        <option value="tiles">Tiles</option>
-                        <option value="electrical">Electrical</option>
-                    </select>
-
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Tell us a little about the work"></textarea>
-
-                    <button class="button" type="submit">Submit Inquiry</button>
-                </form>
+                <a class="button button-light" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
             </div>
         </section>
     </main>
 
-    <!-- Copyright footer -->
+    <!-- Shared site footer -->
     <footer class="site-footer">
-        <div class="container">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="index.html"><span class="brand-mark">JI</span><span>Jitender <strong>Interior</strong></span></a>
+                <p>Careful carpentry and home improvement for the spaces you live in every day.</p>
+                <p class="footer-tagline">Design • Create • Transform<br>Your Dream Interior – Our Expertise</p>
+                <a class="footer-contact-link" href="tel:+919620474787">+91 9620474787</a>
+                <a class="footer-contact-link" href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+            </div>
+            <div class="footer-links">
+                <h2>Explore</h2>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h2>Start a conversation</h2>
+                <p>Tell us what you need and we will be glad to discuss it.</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
             <p>&copy; 2026 Jitender Interior. All rights reserved.</p>
+            <a href="admin.html">Admin</a>
         </div>
     </footer>
+    <a class="floating-whatsapp" href="https://wa.me/919620474787?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20interior%20work." target="_blank" rel="noopener noreferrer" aria-label="Chat with Jitender Interior on WhatsApp">
+        <span class="whatsapp-icon" aria-hidden="true">W</span><span>WhatsApp</span>
+    </a>
 </body>
 </html>

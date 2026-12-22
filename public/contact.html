@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Jitender Interior to discuss carpentry, painting, tile, or electrical work.">
+    <title>Contact Us | Jitender Interior</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html" aria-label="Jitender Interior home"><span class="brand-mark">JI</span><span>Jitender <strong>Interior</strong></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle navigation</span></button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html">About</a><a class="active" href="contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+        <div class="header-meta">
+            <div class="container header-meta-inner">
+                <p>Design • Create • Transform <span>Your Dream Interior – Our Expertise</span></p>
+                <div class="contact-links"><a href="tel:+919620474787">+91 9620474787</a><a href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero-layout">
+                <div class="page-hero-content">
+                    <p class="eyebrow">Let's talk</p>
+                    <h1>Tell us a little about your project.</h1>
+                    <p>Share what you need and we will get back to you to discuss the next steps.</p>
+                </div>
+                <img class="page-hero-image" src="images/lighting-detail.jpg" alt="Light-filled dining room with modern pendant lights">
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <div class="contact-aside">
+                    <img class="poster-image contact-poster" src="images/jitender-poster.jpg" alt="Jitender Interior poster with our taglines and contact number">
+                    <div class="contact-note">
+                        <p class="eyebrow">A few details help us prepare</p>
+                        <h2>What would you like to get done?</h2>
+                        <p>Choose a service and include any useful details such as your area, room, or preferred timing.</p>
+                        <div class="contact-details">
+                            <a href="tel:+919620474787"><span>Call us</span><strong>+91 9620474787</strong></a>
+                            <a href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>Chat with our team</strong></a>
+                        </div>
+                    </div>
+                </div>
+                <form class="inquiry-form form-card" id="inquiry-form">
+                    <div class="form-heading"><p class="eyebrow">Send an inquiry</p><h2>Project inquiry</h2><p>Fields marked with * are required.</p></div>
+                    <div class="form-row">
+                        <div class="form-field"><label for="name">Name *</label><input id="name" name="name" type="text" maxlength="100" autocomplete="name" required></div>
+                        <div class="form-field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="+91 98765 43210" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email"></div>
+                        <div class="form-field"><label for="service">Service needed *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="canteen-setup">Canteen Setup &amp; Interiors</option>
+                                <option value="modular-kitchen">Modular Kitchen</option>
+                                <option value="smart-interiors">Voice Control Smart Interiors</option>
+                                <option value="carpentry">Carpenter Works</option>
+                                <option value="painting">Painting</option>
+                                <option value="tiles">Tiles &amp; Flooring</option>
+                                <option value="electrical">Electrical Works</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field"><label for="location">Your area or location</label><input id="location" name="location" type="text" maxlength="120" autocomplete="address-level2" placeholder="For example, your neighbourhood"></div>
+                    <div class="form-field"><label for="message">Message *</label><textarea id="message" name="message" rows="5" maxlength="2000" required placeholder="Tell us what work you have in mind"></textarea></div>
+                    <button class="button" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+                    <p class="form-status" id="inquiry-status" role="status" aria-live="polite"></p>
+                    <a class="button button-outline whatsapp-retry" id="whatsapp-retry" href="#" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp Again <span aria-hidden="true">→</span></a>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">JI</span><span>Jitender <strong>Interior</strong></span></a><p>Careful carpentry and home improvement for the spaces you live in every day.</p><p class="footer-tagline">Design • Create • Transform<br>Your Dream Interior – Our Expertise</p><a class="footer-contact-link" href="tel:+919620474787">+91 9620474787</a><a class="footer-contact-link" href="https://wa.me/919620474787" target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
+            <div class="footer-links"><h2>Explore</h2><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+            <div class="footer-contact"><h2>Start a conversation</h2><p>Tell us what you need and we will be glad to discuss it.</p></div>
+        </div>
+        <div class="container footer-bottom"><p>&copy; 2026 Jitender Interior. All rights reserved.</p><a href="admin.html">Admin</a></div>
+    </footer>
+    <a class="floating-whatsapp" href="https://wa.me/919620474787?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20interior%20work." target="_blank" rel="noopener noreferrer" aria-label="Chat with Jitender Interior on WhatsApp"><span class="whatsapp-icon" aria-hidden="true">W</span><span>WhatsApp</span></a>
+</body>
+</html>
