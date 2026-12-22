@@ -4,10 +4,12 @@
     --ice: #f0f6fc;
     --blue: #4a90c2;
     --blue-hover: #3b7aad;
+    --link: #2b7ab9;
     --powder: #d6e6f5;
     --border: #e2ebf4;
-    --heading: #2f4858;
-    --body: #556677;
+    --heading: #1b365d;
+    --body: #243447;
+    --secondary: #3d5a73;
     --footer: #e9f1f8;
     --shadow: 0 16px 40px rgba(47, 72, 88, 0.08);
 }
@@ -109,7 +111,7 @@ textarea:focus-visible {
 }
 
 .header-meta-inner > p span {
-    color: var(--body);
+    color: var(--secondary);
     font-weight: 400;
 }
 
@@ -120,7 +122,7 @@ textarea:focus-visible {
 }
 
 .contact-links a {
-    color: var(--blue-hover);
+    color: var(--link);
     font-size: 0.76rem;
     font-weight: 700;
     text-decoration: none;
@@ -128,7 +130,7 @@ textarea:focus-visible {
 
 .contact-links a:hover,
 .footer-contact-link:hover {
-    color: var(--blue);
+    color: var(--link);
 }
 
 .brand {
@@ -167,15 +169,27 @@ textarea:focus-visible {
 }
 
 .site-nav a {
-    color: var(--body);
-    font-size: 0.92rem;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: var(--heading);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
     text-decoration: none;
-    transition: color 0.2s ease;
+    transition: all 0.25s ease;
 }
 
-.site-nav a:hover,
-.site-nav a.active {
-    color: var(--blue);
+.site-nav a:hover {
+    color: var(--link);
+    background: #e9f2fa;
+    transform: translateY(-1px);
+}
+
+.site-nav a.active,
+.site-nav a[aria-current="page"] {
+    color: #2b6ca3;
+    background: var(--powder);
+    font-weight: 700;
 }
 
 .menu-toggle {
@@ -238,7 +252,7 @@ textarea:focus-visible {
 
 .eyebrow {
     margin: 0 0 12px;
-    color: var(--blue);
+    color: var(--link);
     font-size: 0.76rem;
     font-weight: 700;
     letter-spacing: 0.13em;
@@ -277,7 +291,7 @@ h1 {
 }
 
 .hero h1 span {
-    color: var(--blue);
+    color: var(--heading);
 }
 
 .hero-description {
@@ -320,7 +334,7 @@ h1 {
 }
 
 .button-outline {
-    color: var(--blue);
+    color: var(--link);
     background: transparent;
 }
 
@@ -330,7 +344,7 @@ h1 {
 
 .text-link,
 .card-link {
-    color: var(--blue);
+    color: var(--link);
     font-size: 0.91rem;
     font-weight: 700;
     text-decoration: none;
@@ -343,7 +357,7 @@ h1 {
 
 .text-link:hover,
 .card-link:hover {
-    color: var(--blue-hover);
+    color: var(--link);
 }
 
 .hero-proof {
@@ -366,7 +380,7 @@ h1 {
     flex: 0 0 26px;
     place-items: center;
     border-radius: 50%;
-    color: var(--blue);
+    color: var(--link);
     background: var(--powder);
     font-weight: bold;
 }
@@ -421,7 +435,7 @@ h1 {
 }
 
 .image-note small {
-    color: var(--body);
+    color: var(--secondary);
     font-size: 0.77rem;
 }
 
@@ -431,7 +445,7 @@ h1 {
     display: grid;
     place-items: center;
     border-radius: 5px;
-    color: var(--blue);
+    color: var(--link);
     background: var(--powder);
     font-size: 1.4rem;
 }
@@ -542,7 +556,7 @@ h1 {
 
 .poster-tagline {
     margin: 0 0 4px;
-    color: var(--blue-hover);
+    color: var(--link);
     font-size: 0.92rem;
     font-weight: 700;
 }
@@ -638,7 +652,7 @@ h1 {
 }
 
 .card-number {
-    color: var(--blue);
+    color: var(--link);
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -690,7 +704,7 @@ h1 {
 }
 
 .process-step > span {
-    color: var(--blue);
+    color: var(--link);
     font-size: 0.82rem;
     font-weight: 700;
 }
@@ -795,13 +809,13 @@ h1 {
 .button-light {
     flex: 0 0 auto;
     border-color: var(--white);
-    color: var(--blue);
+    color: var(--link);
     background: var(--white);
 }
 
 .button-light:hover {
     border-color: var(--ice);
-    color: var(--blue-hover);
+    color: var(--link);
     background: var(--ice);
 }
 
@@ -860,7 +874,7 @@ h1 {
 }
 
 .service-detail-copy li::marker {
-    color: var(--blue);
+    color: var(--link);
 }
 
 /* Projects page */
@@ -919,6 +933,7 @@ h1 {
 
 .project-caption p {
     margin: 0;
+    color: var(--secondary);
     font-size: 0.89rem;
 }
 
@@ -1034,7 +1049,7 @@ h1 {
     padding: 12px 14px;
     border: 1px solid var(--border);
     border-radius: 7px;
-    color: var(--blue-hover);
+    color: var(--link);
     background: var(--ice);
     text-decoration: none;
 }
@@ -1044,7 +1059,7 @@ h1 {
 }
 
 .contact-details span {
-    color: var(--body);
+    color: var(--secondary);
     font-size: 0.82rem;
 }
 
@@ -1071,6 +1086,7 @@ h1 {
 
 .form-heading > p:last-child {
     margin: 0;
+    color: var(--secondary);
     font-size: 0.85rem;
 }
 
@@ -1111,7 +1127,7 @@ h1 {
 
 .form-field input::placeholder,
 .form-field textarea::placeholder {
-    color: #8a9aa8;
+    color: var(--secondary);
 }
 
 .form-status {
@@ -1294,7 +1310,7 @@ h1 {
 }
 
 .footer-contact-link {
-    color: var(--blue-hover);
+    color: var(--link);
     font-size: 0.86rem;
     font-weight: 700;
     text-decoration: none;
@@ -1316,14 +1332,14 @@ h1 {
 
 .footer-links a,
 .footer-bottom a {
-    color: var(--body);
+    color: var(--link);
     font-size: 0.86rem;
     text-decoration: none;
 }
 
 .footer-links a:hover,
 .footer-bottom a:hover {
-    color: var(--blue);
+    color: var(--link);
 }
 
 .footer-contact > p {
@@ -1462,7 +1478,7 @@ h1 {
     }
 
     .site-nav a {
-        padding: 11px 0;
+        padding: 8px 14px;
     }
 
     .hero {
